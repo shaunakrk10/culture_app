@@ -1,0 +1,31 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Data files
+*.csv
+*.zip
+*.pkl
+*.pt
+*.h5
+*.onnx
+
+# macOS
+.DS_Store
+ml/*.parquet
